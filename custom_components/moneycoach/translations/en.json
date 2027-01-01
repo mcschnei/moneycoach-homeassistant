@@ -17,7 +17,7 @@
         "title": "Re-authenticate MoneyCoach",
         "description": "The stored gateway token is no longer valid. Enter a new one.",
         "data": {
-          "token": "Bearer token"
+          "token": "[%key:component::moneycoach::config::step::user::data::token%]"
         }
       }
     },
@@ -43,18 +43,42 @@
   },
   "entity": {
     "sensor": {
-      "net_worth": { "name": "Net Worth" },
-      "cash_flow_income": { "name": "Income This Month" },
-      "cash_flow_net": { "name": "Cash Flow This Month" },
-      "savings_rate": { "name": "Savings Rate" },
-      "spending": { "name": "Spending This Month" },
-      "budgets_over": { "name": "Budgets Over Limit" },
-      "upcoming_bills_total": { "name": "Upcoming Bills Total" },
-      "upcoming_bills_count": { "name": "Upcoming Bills" },
-      "subscriptions_upcoming_30d": { "name": "Subscriptions Next 30 Days" },
-      "subscriptions_active": { "name": "Active Subscriptions" },
-      "goals_count": { "name": "Goals" },
-      "last_transaction": { "name": "Last Transaction" }
+      "net_worth": {
+        "name": "Net Worth"
+      },
+      "cash_flow_income": {
+        "name": "Income This Month"
+      },
+      "cash_flow_net": {
+        "name": "Cash Flow This Month"
+      },
+      "savings_rate": {
+        "name": "Savings Rate"
+      },
+      "spending": {
+        "name": "Spending This Month"
+      },
+      "budgets_over": {
+        "name": "Budgets Over Limit"
+      },
+      "upcoming_bills_total": {
+        "name": "Upcoming Bills Total"
+      },
+      "upcoming_bills_count": {
+        "name": "Upcoming Bills"
+      },
+      "subscriptions_upcoming_30d": {
+        "name": "Subscriptions Next 30 Days"
+      },
+      "subscriptions_active": {
+        "name": "Active Subscriptions"
+      },
+      "goals_count": {
+        "name": "Goals"
+      },
+      "last_transaction": {
+        "name": "Last Transaction"
+      }
     }
   }
 }

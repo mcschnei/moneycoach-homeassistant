@@ -17,7 +17,7 @@
         "title": "MoneyCoach neu authentifizieren",
         "description": "Der gespeicherte Gateway-Token ist nicht mehr gültig. Bitte einen neuen eingeben.",
         "data": {
-          "token": "Bearer-Token"
+          "token": "[%key:component::moneycoach::config::step::user::data::token%]"
         }
       }
     },
@@ -43,18 +43,42 @@
   },
   "entity": {
     "sensor": {
-      "net_worth": { "name": "Netto-Vermögen" },
-      "cash_flow_income": { "name": "Einnahmen diesen Monat" },
-      "cash_flow_net": { "name": "Cashflow diesen Monat" },
-      "savings_rate": { "name": "Sparquote" },
-      "spending": { "name": "Ausgaben diesen Monat" },
-      "budgets_over": { "name": "Budgets über Limit" },
-      "upcoming_bills_total": { "name": "Anstehende Rechnungen" },
-      "upcoming_bills_count": { "name": "Anstehende Rechnungen (Anzahl)" },
-      "subscriptions_upcoming_30d": { "name": "Abos nächste 30 Tage" },
-      "subscriptions_active": { "name": "Aktive Abos" },
-      "goals_count": { "name": "Ziele" },
-      "last_transaction": { "name": "Letzte Buchung" }
+      "net_worth": {
+        "name": "Netto-Vermögen"
+      },
+      "cash_flow_income": {
+        "name": "Einnahmen diesen Monat"
+      },
+      "cash_flow_net": {
+        "name": "Cashflow diesen Monat"
+      },
+      "savings_rate": {
+        "name": "Sparquote"
+      },
+      "spending": {
+        "name": "Ausgaben diesen Monat"
+      },
+      "budgets_over": {
+        "name": "Budgets über Limit"
+      },
+      "upcoming_bills_total": {
+        "name": "Anstehende Rechnungen"
+      },
+      "upcoming_bills_count": {
+        "name": "Anstehende Rechnungen (Anzahl)"
+      },
+      "subscriptions_upcoming_30d": {
+        "name": "Abos nächste 30 Tage"
+      },
+      "subscriptions_active": {
+        "name": "Aktive Abos"
+      },
+      "goals_count": {
+        "name": "Ziele"
+      },
+      "last_transaction": {
+        "name": "Letzte Buchung"
+      }
     }
   }
 }
