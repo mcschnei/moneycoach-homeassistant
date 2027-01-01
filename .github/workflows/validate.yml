@@ -17,10 +17,11 @@ jobs:
         uses: hacs/action@main
         with:
           category: integration
-          # 'brands' only matters for inclusion in the default HACS store, not
-          # for installing this as a custom repository. Remove this once the
-          # domain is added to home-assistant/brands.
-          ignore: brands
+          # 'brands' and 'topics' only matter for inclusion in the default HACS
+          # store, not for installing this as a custom repository. Remove
+          # 'brands' once the domain is added to home-assistant/brands and
+          # 'topics' once the repository topics are set.
+          ignore: brands topics
 
   hassfest:
     name: Hassfest validation
