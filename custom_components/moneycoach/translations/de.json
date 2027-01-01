@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MoneyCoach",
+        "description": "Verbinde Home Assistant mit einem MoneyCoach-MCP-Gateway (Streamable HTTP, JSON-RPC 2.0), das die read-only MoneyCoach-Tools bereitstellt. Gib die Basis-URL des Gateways und dessen Bearer-Token ein.",
+        "data": {
+          "url": "Gateway-URL",
+          "token": "Bearer-Token"
+        },
+        "data_description": {
+          "url": "Basis-URL des MoneyCoach-MCP-Gateways, z. B. http://192.168.1.10:2031 (die Integration hängt /mcp an)",
+          "token": "Der Bearer-Token, den das Gateway im Authorization-Header erwartet"
+        }
+      },
+      "reauth_confirm": {
+        "title": "MoneyCoach neu authentifizieren",
+        "description": "Der gespeicherte Gateway-Token ist nicht mehr gültig. Bitte einen neuen eingeben.",
+        "data": {
+          "token": "Bearer-Token"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen. Prüfe, ob die Gateway-URL von Home Assistant aus erreichbar ist und die MoneyCoach-App läuft.",
+      "invalid_auth": "Ungültiger Gateway-Token.",
+      "invalid_url": "Gib eine vollständige URL inklusive http:// oder https:// ein"
+    },
+    "abort": {
+      "already_configured": "Dieses MoneyCoach-Gateway ist bereits konfiguriert.",
+      "reauth_successful": "Neu-Authentifizierung erfolgreich."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "MoneyCoach-Optionen",
+        "data": {
+          "scan_interval": "Abrufintervall (Minuten)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "net_worth": { "name": "Netto-Vermögen" },
+      "cash_flow_income": { "name": "Einnahmen diesen Monat" },
+      "cash_flow_net": { "name": "Cashflow diesen Monat" },
+      "savings_rate": { "name": "Sparquote" },
+      "spending": { "name": "Ausgaben diesen Monat" },
+      "budgets_over": { "name": "Budgets über Limit" },
+      "upcoming_bills_total": { "name": "Anstehende Rechnungen" },
+      "upcoming_bills_count": { "name": "Anstehende Rechnungen (Anzahl)" },
+      "subscriptions_upcoming_30d": { "name": "Abos nächste 30 Tage" },
+      "subscriptions_active": { "name": "Aktive Abos" },
+      "goals_count": { "name": "Ziele" },
+      "last_transaction": { "name": "Letzte Buchung" }
+    }
+  }
+}
